@@ -49,7 +49,7 @@ services:
     restart: "no"
 
   migrator:
-    image: rust:1.101@sha256:a5d76ab59567419a8985e44499adc7609f2d6229a004d02b300d9d9947d76fc2
+    image: rust:1.101@sha256:5acc77a1b13f4770295cabb9bec92ad15fea1f773af2e468a26af954b2fb31be
     container_name: xlair-dev-migrator
     working_dir: /workspace
     entrypoint: ["cargo", "run", "-p", "migration", "--"]
